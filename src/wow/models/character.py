@@ -95,6 +95,11 @@ class CharacterProfile(Document):
         is_remix: Whether this is a Remix character.
         guild: The character's guild, or ``None`` if it has none.
         hunter_pets: A link to a hunter's pets. Only hunters have it.
+        average_item_level: The average item level of the character's best gear, or ``None`` if the profile has
+            none. Profiles written since a Blizzard change between 2026-11-18 and 2026-11-30 leave both item levels
+            out; older ones still carry them.
+        equipped_item_level: The average item level of the gear the character wears, or ``None`` like
+            ``average_item_level``.
     """
 
     id: int
@@ -109,8 +114,6 @@ class CharacterProfile(Document):
     level: int
     experience: int
     achievement_points: int
-    average_item_level: int
-    equipped_item_level: int
     last_login_timestamp: int
     is_remix: bool
     achievements: Link
@@ -130,6 +133,8 @@ class CharacterProfile(Document):
     titles: Link
     guild: GuildRef | None = None
     hunter_pets: Link | None = None
+    average_item_level: int | None = None
+    equipped_item_level: int | None = None
 
 
 class CharacterStatus(Document):

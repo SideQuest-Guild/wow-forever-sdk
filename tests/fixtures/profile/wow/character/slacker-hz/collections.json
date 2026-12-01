@@ -1,0 +1,46 @@
+{
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz/collections?namespace=profile-forever-us"
+      }
+    },
+    "character": {
+      "id": 5068435,
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz?namespace=profile-forever-us"
+      },
+      "name": "Slacker",
+      "slug": "slacker-hz",
+      "surname": "Hz"
+    },
+    "heirlooms": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz/collections/heirlooms?namespace=profile-forever-us"
+    },
+    "mounts": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz/collections/mounts?namespace=profile-forever-us"
+    },
+    "pets": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz/collections/pets?namespace=profile-forever-us"
+    },
+    "toys": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz/collections/toys?namespace=profile-forever-us"
+    },
+    "transmogs": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz/collections/transmogs?namespace=profile-forever-us"
+    }
+  },
+  "headers": {
+    "battlenet-namespace": "profile-forever-us",
+    "content-type": "application/json;charset=UTF-8",
+    "last-modified": "Tue, 1 Dec 2026 03:06:59 GMT"
+  },
+  "request": {
+    "params": {
+      "locale": "en_US",
+      "namespace": "profile-forever-us"
+    },
+    "path": "/profile/wow/character/slacker-hz/collections"
+  },
+  "status": 200
+}

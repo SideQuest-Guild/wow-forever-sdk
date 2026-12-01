@@ -1,0 +1,580 @@
+{
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz/achievements/statistics?namespace=profile-forever-us"
+      }
+    },
+    "categories": [
+      {
+        "id": 130,
+        "name": "Character",
+        "statistics": [
+          {
+            "id": 64222,
+            "last_updated_timestamp": 1796072034000,
+            "name": "Times camped",
+            "quantity": 238.0
+          }
+        ],
+        "sub_categories": [
+          {
+            "id": 145,
+            "name": "Consumables",
+            "statistics": [
+              {
+                "id": 345,
+                "last_updated_timestamp": 1795507658000,
+                "name": "Health potions consumed",
+                "quantity": 4.0
+              },
+              {
+                "id": 922,
+                "last_updated_timestamp": 1793930817000,
+                "name": "Mana potions consumed",
+                "quantity": 1.0
+              },
+              {
+                "id": 923,
+                "last_updated_timestamp": 1795964396000,
+                "name": "Elixirs consumed",
+                "quantity": 5.0
+              },
+              {
+                "id": 346,
+                "last_updated_timestamp": 1796093059000,
+                "name": "Beverages consumed",
+                "quantity": 1400.0
+              },
+              {
+                "id": 347,
+                "last_updated_timestamp": 1796086449000,
+                "name": "Food eaten",
+                "quantity": 59.0
+              }
+            ]
+          },
+          {
+            "id": 147,
+            "name": "Reputation",
+            "statistics": [
+              {
+                "id": 378,
+                "last_updated_timestamp": 1796072323000,
+                "name": "Most factions at Revered or higher",
+                "quantity": 1.0
+              },
+              {
+                "id": 529,
+                "last_updated_timestamp": 1796072323000,
+                "name": "Most factions at Honored or higher",
+                "quantity": 8.0
+              },
+              {
+                "id": 1466,
+                "last_updated_timestamp": 1796076400000,
+                "name": "Most Alliance factions at Exalted",
+                "quantity": 4.0
+              },
+              {
+                "id": 931,
+                "last_updated_timestamp": 1796076820000,
+                "name": "Total factions encountered",
+                "quantity": 20.0
+              }
+            ]
+          },
+          {
+            "id": 191,
+            "name": "Gear",
+            "statistics": [
+              {
+                "id": 339,
+                "last_updated_timestamp": 1796072323000,
+                "name": "Mounts owned",
+                "quantity": 2.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "name": "Player vs. Player",
+        "statistics": [
+          {
+            "id": 1501,
+            "last_updated_timestamp": 1794802176000,
+            "name": "Total deaths from other players",
+            "quantity": 4.0
+          }
+        ]
+      },
+      {
+        "id": 14807,
+        "name": "Dungeons & Raids",
+        "statistics": [
+          {
+            "id": 932,
+            "last_updated_timestamp": 1796091990000,
+            "name": "Total 5-player dungeons entered",
+            "quantity": 25.0
+          },
+          {
+            "id": 933,
+            "last_updated_timestamp": 1794812246000,
+            "name": "Total 10-player raids entered",
+            "quantity": 3.0
+          }
+        ],
+        "sub_categories": [
+          {
+            "id": 14821,
+            "name": "Boss Kills",
+            "statistics": [
+              {
+                "id": 63572,
+                "last_updated_timestamp": 1794619665000,
+                "name": "Shade of the Archmage Kills (City of Dalaran)",
+                "quantity": 2.0
+              },
+              {
+                "id": 63589,
+                "last_updated_timestamp": 1794619165000,
+                "name": "Lyn the Ignored Kills (City of Dalaran)",
+                "quantity": 1.0
+              },
+              {
+                "id": 63575,
+                "last_updated_timestamp": 1795324838000,
+                "name": "Blazeroar Kills (Alcaz Prison)",
+                "quantity": 1.0
+              },
+              {
+                "id": 1094,
+                "last_updated_timestamp": 1795062474000,
+                "name": "Chief Ukorz Sandscalp kills (Zul'Farrak)",
+                "quantity": 2.0
+              },
+              {
+                "id": 6143,
+                "last_updated_timestamp": 1795155010000,
+                "name": "Princess Theradras kills (Maraudon)",
+                "quantity": 1.0
+              },
+              {
+                "id": 6144,
+                "last_updated_timestamp": 1795410827000,
+                "name": "Shade of Eranikus kills (Sunken Temple)",
+                "quantity": 2.0
+              },
+              {
+                "id": 1095,
+                "last_updated_timestamp": 1796093190000,
+                "name": "Emperor Dagran Thaurissan kills (Blackrock Depths)",
+                "quantity": 3.0
+              },
+              {
+                "id": 15031,
+                "last_updated_timestamp": 1796086684000,
+                "name": "Baron Rivendare kills (Stratholme)",
+                "quantity": 3.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 128,
+        "name": "Kills",
+        "statistics": [
+          {
+            "id": 1197,
+            "last_updated_timestamp": 1796093190000,
+            "name": "Total kills",
+            "quantity": 16185.0
+          },
+          {
+            "id": 1198,
+            "last_updated_timestamp": 1796093190000,
+            "name": "Total kills that grant experience or honor",
+            "quantity": 14571.0
+          }
+        ],
+        "sub_categories": [
+          {
+            "id": 135,
+            "name": "Creatures",
+            "statistics": [
+              {
+                "id": 107,
+                "last_updated_timestamp": 1796093190000,
+                "name": "Creatures killed",
+                "quantity": 16037.0
+              },
+              {
+                "id": 1337,
+                "last_updated_timestamp": 1796093190000,
+                "name": "Different creature types killed",
+                "quantity": 9.0
+              },
+              {
+                "description": "Humanoid",
+                "id": 1336,
+                "last_updated_timestamp": 1796093190000,
+                "name": "Creature type killed the most",
+                "quantity": 8230.0
+              },
+              {
+                "id": 108,
+                "last_updated_timestamp": 1796085155000,
+                "name": "Critters killed",
+                "quantity": 146.0
+              }
+            ]
+          },
+          {
+            "id": 137,
+            "name": "Killing Blows",
+            "statistics": [
+              {
+                "id": 1487,
+                "last_updated_timestamp": 1796093099000,
+                "name": "Total Killing Blows",
+                "quantity": 7718.0
+              },
+              {
+                "id": 1488,
+                "last_updated_timestamp": 1796088921000,
+                "name": "World Killing Blows",
+                "quantity": 6077.0
+              },
+              {
+                "description": "Eastern Kingdoms",
+                "id": 1489,
+                "last_updated_timestamp": 1796088921000,
+                "name": "Continent with the most Killing Blows",
+                "quantity": 3525.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 122,
+        "name": "Deaths",
+        "statistics": [
+          {
+            "id": 60,
+            "last_updated_timestamp": 1796086322000,
+            "name": "Total deaths",
+            "quantity": 185.0
+          }
+        ],
+        "sub_categories": [
+          {
+            "id": 125,
+            "name": "Dungeons and Raids",
+            "statistics": [
+              {
+                "id": 321,
+                "last_updated_timestamp": 1796086322000,
+                "name": "Total raid and dungeon deaths",
+                "quantity": 16.0
+              },
+              {
+                "id": 918,
+                "last_updated_timestamp": 1796086322000,
+                "name": "Total deaths in 5-player dungeons",
+                "quantity": 14.0
+              },
+              {
+                "id": 917,
+                "last_updated_timestamp": 1794802176000,
+                "name": "Total deaths in 10-player raids",
+                "quantity": 2.0
+              }
+            ]
+          },
+          {
+            "id": 126,
+            "name": "World",
+            "statistics": [
+              {
+                "id": 112,
+                "last_updated_timestamp": 1794696999000,
+                "name": "Deaths from drowning",
+                "quantity": 4.0
+              },
+              {
+                "id": 594,
+                "last_updated_timestamp": 1793865211000,
+                "name": "Deaths from Hogger",
+                "quantity": 1.0
+              },
+              {
+                "id": 114,
+                "last_updated_timestamp": 1795333087000,
+                "name": "Deaths from falling",
+                "quantity": 3.0
+              },
+              {
+                "id": 115,
+                "last_updated_timestamp": 1795333611000,
+                "name": "Deaths from fire and lava",
+                "quantity": 1.0
+              }
+            ]
+          },
+          {
+            "id": 127,
+            "name": "Resurrection",
+            "statistics": [
+              {
+                "id": 796,
+                "last_updated_timestamp": 1795941493000,
+                "name": "Resurrected by priests",
+                "quantity": 1.0
+              },
+              {
+                "id": 1229,
+                "last_updated_timestamp": 1795333112000,
+                "name": "Revived by druids",
+                "quantity": 2.0
+              },
+              {
+                "id": 799,
+                "last_updated_timestamp": 1796086372000,
+                "name": "Spirit returned to body by shamans",
+                "quantity": 2.0
+              },
+              {
+                "id": 800,
+                "last_updated_timestamp": 1794798896000,
+                "name": "Redeemed by paladins",
+                "quantity": 2.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 133,
+        "name": "Quests",
+        "statistics": [
+          {
+            "id": 98,
+            "last_updated_timestamp": 1796087283000,
+            "name": "Quests completed",
+            "quantity": 910.0
+          },
+          {
+            "id": 95,
+            "last_updated_timestamp": 1796087283000,
+            "name": "Average quests completed per day",
+            "quantity": 0.0
+          },
+          {
+            "id": 94,
+            "last_updated_timestamp": 1796089092000,
+            "name": "Quests abandoned",
+            "quantity": 120.0
+          }
+        ]
+      },
+      {
+        "id": 132,
+        "name": "Skills",
+        "statistics": [
+          {
+            "id": 1199,
+            "last_updated_timestamp": 1796072323000,
+            "name": "Professions learned",
+            "quantity": 2.0
+          },
+          {
+            "id": 1201,
+            "last_updated_timestamp": 1796072323000,
+            "name": "Professions at maximum skill",
+            "quantity": 2.0
+          },
+          {
+            "id": 1200,
+            "last_updated_timestamp": 1796072323000,
+            "name": "Secondary skills at maximum skill",
+            "quantity": 3.0
+          },
+          {
+            "id": 1202,
+            "last_updated_timestamp": 1796090842000,
+            "name": "Weapon skills at maximum skill",
+            "quantity": 5.0
+          }
+        ],
+        "sub_categories": [
+          {
+            "id": 178,
+            "name": "Secondary Skills",
+            "statistics": [
+              {
+                "id": 1524,
+                "last_updated_timestamp": 1796072323000,
+                "name": "Cooking skill",
+                "quantity": 209.0
+              },
+              {
+                "id": 1745,
+                "last_updated_timestamp": 1796072323000,
+                "name": "Cooking Recipes known",
+                "quantity": 46.0
+              },
+              {
+                "id": 281,
+                "last_updated_timestamp": 1796072323000,
+                "name": "First Aid skill",
+                "quantity": 54.0
+              },
+              {
+                "id": 1748,
+                "last_updated_timestamp": 1796072323000,
+                "name": "First Aid Manuals learned",
+                "quantity": 8.0
+              },
+              {
+                "id": 1519,
+                "last_updated_timestamp": 1796072323000,
+                "name": "Fishing skill",
+                "quantity": 43.0
+              },
+              {
+                "id": 1518,
+                "last_updated_timestamp": 1794719109000,
+                "name": "Fish caught",
+                "quantity": 42.0
+              },
+              {
+                "id": 1456,
+                "last_updated_timestamp": 1794719109000,
+                "name": "Fish and other things caught",
+                "quantity": 42.0
+              }
+            ]
+          },
+          {
+            "id": 173,
+            "name": "Professions",
+            "statistics": [
+              {
+                "id": 1535,
+                "last_updated_timestamp": 1796072323000,
+                "name": "Highest Enchanting skill",
+                "quantity": 300.0
+              },
+              {
+                "id": 178,
+                "last_updated_timestamp": 1796072323000,
+                "name": "Enchanting formulae learned",
+                "quantity": 169.0
+              },
+              {
+                "id": 183,
+                "last_updated_timestamp": 1796072060000,
+                "name": "Materials produced from disenchanting",
+                "quantity": 810.0
+              },
+              {
+                "id": 181,
+                "last_updated_timestamp": 1796072059000,
+                "name": "Items disenchanted",
+                "quantity": 375.0
+              },
+              {
+                "id": 1542,
+                "last_updated_timestamp": 1796072323000,
+                "name": "Highest Tailoring skill",
+                "quantity": 244.0
+              },
+              {
+                "id": 1741,
+                "last_updated_timestamp": 1796072323000,
+                "name": "Tailoring Patterns learned",
+                "quantity": 104.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 134,
+        "name": "Travel",
+        "statistics": [
+          {
+            "id": 349,
+            "last_updated_timestamp": 1796091200000,
+            "name": "Flight paths taken",
+            "quantity": 230.0
+          },
+          {
+            "id": 2277,
+            "last_updated_timestamp": 1795937852000,
+            "name": "Summons accepted",
+            "quantity": 5.0
+          },
+          {
+            "id": 350,
+            "last_updated_timestamp": 1796093293000,
+            "name": "Mage Portals taken",
+            "quantity": 20.0
+          },
+          {
+            "description": "Portal to Ironforge",
+            "id": 1339,
+            "last_updated_timestamp": 1796093293000,
+            "name": "Mage portal taken most",
+            "quantity": 7.0
+          },
+          {
+            "id": 353,
+            "last_updated_timestamp": 1796011603000,
+            "name": "Number of times hearthed",
+            "quantity": 62.0
+          }
+        ]
+      },
+      {
+        "id": 131,
+        "name": "Social",
+        "statistics": [
+          {
+            "id": 1065,
+            "last_updated_timestamp": 1795923004000,
+            "name": "Total waves",
+            "quantity": 6.0
+          }
+        ]
+      }
+    ],
+    "character": {
+      "id": 5068435,
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz?namespace=profile-forever-us"
+      },
+      "name": "Slacker",
+      "slug": "slacker-hz",
+      "surname": "Hz"
+    }
+  },
+  "headers": {
+    "battlenet-namespace": "profile-forever-us",
+    "content-type": "application/json;charset=UTF-8",
+    "last-modified": "Tue, 1 Dec 2026 03:06:59 GMT"
+  },
+  "request": {
+    "params": {
+      "locale": "en_US",
+      "namespace": "profile-forever-us"
+    },
+    "path": "/profile/wow/character/slacker-hz/achievements/statistics"
+  },
+  "status": 200
+}

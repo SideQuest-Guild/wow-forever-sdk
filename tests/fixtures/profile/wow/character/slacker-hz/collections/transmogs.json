@@ -1,0 +1,2068 @@
+{
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz/collections/transmogs?namespace=profile-forever-us"
+      }
+    },
+    "slots": [
+      {
+        "appearances": [
+          {
+            "id": 29124,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/29124?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63390,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63390?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64094,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64094?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64412,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64412?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65489,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65489?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65518,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65518?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65582,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65582?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66094,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66094?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66154,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66154?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66468,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66468?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66481,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66481?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66579,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66579?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67138,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67138?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67218,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67218?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68072,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68072?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68359,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68359?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130099,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130099?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 132004,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/132004?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 134071,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/134071?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Head",
+          "type": "HEAD"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 63591,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63591?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64361,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64361?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64444,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64444?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64494,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64494?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64501,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64501?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64636,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64636?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64795,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64795?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65273,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65273?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65439,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65439?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66157,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66157?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66212,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66212?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66979,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66979?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67114,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67114?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67205,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67205?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67211,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67211?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68355,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68355?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130100,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130100?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Shoulder",
+          "type": "SHOULDER"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 63238,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63238?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63979,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63979?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65081,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65081?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65168,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65168?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Shirt",
+          "type": "BODY"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 63586,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63586?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63832,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63832?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64495,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64495?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65431,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65431?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65453,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65453?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66089,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66089?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66139,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66139?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66175,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66175?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67039,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67039?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67084,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67084?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130107,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130107?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 133548,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/133548?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Chest",
+          "type": "CHEST"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 64078,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64078?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64281,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64281?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64496,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64496?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64503,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64503?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64753,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64753?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65349,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65349?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66067,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66067?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66495,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66495?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 93704,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/93704?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130093,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130093?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130493,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130493?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Waist",
+          "type": "WAIST"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 63237,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63237?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63455,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63455?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63578,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63578?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63590,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63590?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63632,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63632?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63836,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63836?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64093,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64093?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64493,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64493?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64500,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64500?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64790,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64790?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65072,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65072?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65315,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65315?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66023,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66023?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66091,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66091?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66169,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66169?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66213,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66213?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66301,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66301?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66493,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66493?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67093,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67093?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67142,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67142?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130041,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130041?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130103,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130103?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 133528,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/133528?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Legs",
+          "type": "LEGS"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 40283,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/40283?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63230,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63230?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63575,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63575?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63581,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63581?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63830,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63830?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64118,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64118?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64155,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64155?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64316,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64316?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64635,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64635?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65107,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65107?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65269,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65269?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65806,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65806?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65971,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65971?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65980,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65980?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66176,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66176?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67271,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67271?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68468,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68468?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 69126,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/69126?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130042,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130042?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130043,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130043?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130104,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130104?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Feet",
+          "type": "FEET"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 40284,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/40284?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63398,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63398?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64278,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64278?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64280,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64280?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64284,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64284?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64441,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64441?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64491,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64491?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64497,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64497?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64566,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64566?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64574,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64574?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65071,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65071?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65586,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65586?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66613,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66613?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Wrist",
+          "type": "WRIST"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 63277,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63277?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63436,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63436?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63583,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63583?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63779,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63779?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63914,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63914?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63930,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63930?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64426,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64426?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64492,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64492?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64499,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64499?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64569,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64569?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64571,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64571?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64671,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64671?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65252,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65252?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65444,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65444?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65471,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65471?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65547,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65547?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65809,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65809?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65876,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65876?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65985,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65985?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66444,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66444?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66484,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66484?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68066,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68066?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68387,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68387?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 93698,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/93698?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130105,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130105?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130417,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130417?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 132027,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/132027?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Hands",
+          "type": "HAND"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 63311,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63311?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63336,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63336?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63429,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63429?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63499,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63499?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63782,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63782?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63800,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63800?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63825,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63825?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63839,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63839?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64022,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64022?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64023,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64023?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64437,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64437?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64561,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64561?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64611,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64611?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64949,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64949?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65686,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65686?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66839,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66839?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66977,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66977?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67071,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67071?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 83603,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/83603?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 131923,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/131923?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 132291,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/132291?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 133534,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/133534?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "One-Hand",
+          "type": "WEAPON"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 65211,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65211?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Off Hand",
+          "type": "SHIELD"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 2352,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/2352?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63399,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63399?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63453,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63453?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63478,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63478?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63514,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63514?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63521,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63521?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63567,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63567?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63582,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63582?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63588,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63588?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63837,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63837?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63986,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63986?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64003,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64003?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64004,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64004?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64072,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64072?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64219,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64219?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64362,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64362?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64373,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64373?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64411,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64411?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64449,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64449?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64454,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64454?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64498,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64498?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64616,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64616?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64617,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64617?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64713,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64713?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64765,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64765?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64774,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64774?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65201,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65201?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65253,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65253?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65550,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65550?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65567,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65567?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65718,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65718?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65784,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65784?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65965,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65965?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65973,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65973?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66018,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66018?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66048,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66048?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66244,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66244?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66307,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66307?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66537,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66537?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66592,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66592?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66596,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66596?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66641,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66641?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66702,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66702?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67112,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67112?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67284,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67284?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67508,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67508?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67822,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67822?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130106,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130106?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Back",
+          "type": "CLOAK"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 63337,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63337?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63386,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63386?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63388,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63388?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63464,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63464?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63631,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63631?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63826,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63826?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64090,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64090?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64267,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64267?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64562,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64562?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64996,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64996?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65037,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65037?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65641,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65641?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66433,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66433?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66505,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66505?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66543,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66543?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67024,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67024?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 122971,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/122971?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 132052,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/132052?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Two-Hand",
+          "type": "TWOHWEAPON"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 57191,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/57191?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Bag",
+          "type": "BAG"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 33156,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/33156?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Tabard",
+          "type": "TABARD"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 63456,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63456?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63990,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63990?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64368,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64368?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64565,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64565?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64623,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64623?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65084,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65084?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65145,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65145?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65369,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65369?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65443,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65443?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65704,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65704?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65778,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65778?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65974,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65974?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66144,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66144?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66973,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66973?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68037,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68037?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68062,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68062?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68074,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68074?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68378,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68378?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130101,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130101?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 132000,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/132000?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 132447,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/132447?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 132527,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/132527?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Chest",
+          "type": "ROBE"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 63225,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63225?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63314,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63314?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63366,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63366?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63379,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63379?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63413,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63413?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63457,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63457?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63473,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63473?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63503,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63503?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63624,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63624?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63626,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63626?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63765,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63765?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64009,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64009?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64017,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64017?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64039,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64039?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64438,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64438?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64995,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64995?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66500,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66500?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66503,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66503?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66618,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66618?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68358,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68358?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68382,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68382?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 122973,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/122973?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130497,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130497?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 131297,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/131297?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 133535,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/133535?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Main Hand",
+          "type": "WEAPONMAINHAND"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 63395,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63395?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 63462,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63462?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64009,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64009?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64014,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64014?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64068,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64068?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64086,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64086?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65130,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65130?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65602,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65602?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65606,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65606?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66600,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66600?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 69145,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/69145?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 122972,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/122972?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 130496,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/130496?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 133624,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/133624?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Held In Off-hand",
+          "type": "HOLDABLE"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 63946,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/63946?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Ammo",
+          "type": "AMMO"
+        }
+      },
+      {
+        "appearances": [
+          {
+            "id": 64928,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64928?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64930,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64930?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64935,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64935?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 64936,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/64936?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 65748,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/65748?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66524,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66524?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 66655,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/66655?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67011,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67011?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 67589,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/67589?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 68368,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/68368?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 131298,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/131298?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 131976,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/131976?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 132119,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/132119?namespace=static-1.60.1_70399-forever-us"
+            }
+          },
+          {
+            "id": 132340,
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-appearance/132340?namespace=static-1.60.1_70399-forever-us"
+            }
+          }
+        ],
+        "slot": {
+          "name": "Ranged",
+          "type": "RANGEDRIGHT"
+        }
+      }
+    ]
+  },
+  "headers": {
+    "battlenet-namespace": "profile-forever-us",
+    "content-type": "application/json;charset=UTF-8",
+    "last-modified": "Tue, 1 Dec 2026 03:06:59 GMT"
+  },
+  "request": {
+    "params": {
+      "locale": "en_US",
+      "namespace": "profile-forever-us"
+    },
+    "path": "/profile/wow/character/slacker-hz/collections/transmogs"
+  },
+  "status": 200
+}

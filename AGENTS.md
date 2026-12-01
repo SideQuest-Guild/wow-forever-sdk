@@ -15,6 +15,9 @@ explains it to users. `docs/development.md` covers setup, layout, checks, fixtur
 - Profile documents are written when the character logs out, so their shape follows Blizzard's updates one character
   at a time. Blizzard's 2026-11-05 update added hit, expertise, defense, ranged and movement stats to `statistics`;
   sheets written before it lack them, so those fields stay optional. Daribow Thaumaturge's fixture is the old shape.
+- Profiles written since a Blizzard change between 2026-11-18 and 2026-11-30 have no `average_item_level` or
+  `equipped_item_level` (checked 2026-11-30: every fixture character who logged out since lacks both; `aille-mistgaze`
+  and `septo-caine`, last out on 11-18 and 11-09, still carry them). `slacker-hz` is the new shape's fixture.
 - The web API calls the game `forever` (`static-forever-us`). Inside the client, Blizzard's UI source and the data
   tools still call it `camelot`: `WOW_PROJECT_CAMELOT` is 18, the interface number is 16001, and `forever` has been
   an alias only since build 70291. Search for both names.

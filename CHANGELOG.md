@@ -5,6 +5,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-11-30
+
+### Fixed
+
+- `client.characters.get` reads profiles with no `average_item_level` or `equipped_item_level`. Battle.net stopped
+  sending both in profiles written since a change between 2026-11-18 and 2026-11-30, so every character who has
+  logged out since raised `APIResponseValidationError`. Both fields are now `int | None`.
+
 ## [0.6.0] - 2026-11-13
 
 ### Added

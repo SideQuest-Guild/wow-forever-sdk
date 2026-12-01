@@ -1,0 +1,305 @@
+{
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz/reputations?namespace=profile-forever-us"
+      }
+    },
+    "character": {
+      "id": 5068435,
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz?namespace=profile-forever-us"
+      },
+      "name": "Slacker",
+      "slug": "slacker-hz",
+      "surname": "Hz"
+    },
+    "reputations": [
+      {
+        "faction": {
+          "id": 54,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/54?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Gnomeregan Exiles"
+        },
+        "standing": {
+          "max": 12000,
+          "name": "Honored",
+          "raw": 9720,
+          "tier": 5,
+          "value": 720
+        }
+      },
+      {
+        "faction": {
+          "id": 2747,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/2747?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Barkskin Burrow"
+        },
+        "standing": {
+          "max": 3000,
+          "name": "Unfriendly",
+          "raw": -1570,
+          "tier": 2,
+          "value": 1430
+        }
+      },
+      {
+        "faction": {
+          "id": 577,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/577?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Everlook"
+        },
+        "standing": {
+          "max": 6000,
+          "name": "Friendly",
+          "raw": 8945,
+          "tier": 4,
+          "value": 5945
+        }
+      },
+      {
+        "faction": {
+          "id": 576,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/576?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Timbermaw Hold"
+        },
+        "standing": {
+          "max": 3000,
+          "name": "Neutral",
+          "raw": 345,
+          "tier": 3,
+          "value": 345
+        }
+      },
+      {
+        "faction": {
+          "id": 470,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/470?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Ratchet"
+        },
+        "standing": {
+          "max": 6000,
+          "name": "Friendly",
+          "raw": 8420,
+          "tier": 4,
+          "value": 5420
+        }
+      },
+      {
+        "faction": {
+          "id": 369,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/369?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Gadgetzan"
+        },
+        "standing": {
+          "max": 12000,
+          "name": "Honored",
+          "raw": 10665,
+          "tier": 5,
+          "value": 1665
+        }
+      },
+      {
+        "faction": {
+          "id": 609,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/609?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Cenarion Circle"
+        },
+        "standing": {
+          "max": 3000,
+          "name": "Neutral",
+          "raw": 900,
+          "tier": 3,
+          "value": 900
+        }
+      },
+      {
+        "faction": {
+          "id": 87,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/87?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Bloodsail Buccaneers"
+        },
+        "standing": {
+          "max": 36000,
+          "name": "Hated",
+          "raw": -33275,
+          "tier": 0,
+          "value": 8725
+        }
+      },
+      {
+        "faction": {
+          "id": 47,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/47?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Ironforge"
+        },
+        "standing": {
+          "max": 12000,
+          "name": "Honored",
+          "raw": 11528,
+          "tier": 5,
+          "value": 2528
+        }
+      },
+      {
+        "faction": {
+          "id": 72,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/72?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Stormwind"
+        },
+        "standing": {
+          "max": 21000,
+          "name": "Revered",
+          "raw": 24756,
+          "tier": 6,
+          "value": 3756
+        }
+      },
+      {
+        "faction": {
+          "id": 2826,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/2826?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Brotherhood of the Horse"
+        },
+        "standing": {
+          "max": 6000,
+          "name": "Friendly",
+          "raw": 6656,
+          "tier": 4,
+          "value": 3656
+        }
+      },
+      {
+        "faction": {
+          "id": 529,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/529?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Argent Dawn"
+        },
+        "standing": {
+          "max": 6000,
+          "name": "Friendly",
+          "raw": 6888,
+          "tier": 4,
+          "value": 3888
+        }
+      },
+      {
+        "faction": {
+          "id": 809,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/809?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Shen'dralar"
+        },
+        "standing": {
+          "max": 3000,
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3,
+          "value": 0
+        }
+      },
+      {
+        "faction": {
+          "id": 69,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/69?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Darnassus"
+        },
+        "standing": {
+          "max": 12000,
+          "name": "Honored",
+          "raw": 12823,
+          "tier": 5,
+          "value": 3823
+        }
+      },
+      {
+        "faction": {
+          "id": 2827,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/2827?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Powderfuse"
+        },
+        "standing": {
+          "max": 12000,
+          "name": "Honored",
+          "raw": 9755,
+          "tier": 5,
+          "value": 755
+        }
+      },
+      {
+        "faction": {
+          "id": 21,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/21?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Booty Bay"
+        },
+        "standing": {
+          "max": 12000,
+          "name": "Honored",
+          "raw": 11335,
+          "tier": 5,
+          "value": 2335
+        }
+      },
+      {
+        "faction": {
+          "id": 2740,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/2740?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Kirin Tor"
+        },
+        "standing": {
+          "max": 3000,
+          "name": "Neutral",
+          "raw": 2416,
+          "tier": 3,
+          "value": 2416
+        }
+      }
+    ]
+  },
+  "headers": {
+    "battlenet-namespace": "profile-forever-us",
+    "content-type": "application/json;charset=UTF-8",
+    "last-modified": "Tue, 1 Dec 2026 03:06:59 GMT"
+  },
+  "request": {
+    "params": {
+      "locale": "en_US",
+      "namespace": "profile-forever-us"
+    },
+    "path": "/profile/wow/character/slacker-hz/reputations"
+  },
+  "status": 200
+}
