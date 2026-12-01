@@ -1,0 +1,316 @@
+{
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz/quests?namespace=profile-forever-us"
+      }
+    },
+    "character": {
+      "id": 5068435,
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz?namespace=profile-forever-us"
+      },
+      "name": "Slacker",
+      "slug": "slacker-hz",
+      "surname": "Hz"
+    },
+    "completed": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz/quests/completed?namespace=profile-forever-us"
+    },
+    "in_progress": [
+      {
+        "id": 5251,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/5251?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Archivist"
+      },
+      {
+        "id": 95787,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/95787?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Take Two With Water"
+      },
+      {
+        "id": 97173,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/97173?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Blackmaw Magic"
+      },
+      {
+        "id": 4729,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4729?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Kibler's Exotic Pets"
+      },
+      {
+        "id": 95789,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/95789?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Shady Saltseers"
+      },
+      {
+        "id": 4726,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4726?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Broodling Essence"
+      },
+      {
+        "id": 4296,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4296?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Tablet of the Seven"
+      },
+      {
+        "id": 5246,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/5246?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Fragments of the Past"
+      },
+      {
+        "id": 2770,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/2770?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Gahz'rilla"
+      },
+      {
+        "id": 4866,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4866?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Mother's Milk"
+      },
+      {
+        "id": 97130,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/97130?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Ancient Gurubashi Secrets"
+      },
+      {
+        "id": 93510,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/93510?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Wake Memories"
+      },
+      {
+        "id": 8285,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/8285?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Deserter"
+      },
+      {
+        "id": 95788,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/95788?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Magics of the Drowned City"
+      },
+      {
+        "id": 89228,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/89228?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Winter Frontier Fishery"
+      },
+      {
+        "id": 5382,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/5382?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Doctor Theolen Krastinov, the Butcher"
+      },
+      {
+        "id": 6026,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/6026?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "That's Asking A Lot"
+      },
+      {
+        "id": 96077,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/96077?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Belle's Ring"
+      },
+      {
+        "id": 5213,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/5213?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Active Agent"
+      },
+      {
+        "id": 7488,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/7488?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Lethtendris's Web"
+      },
+      {
+        "id": 4862,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4862?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "En-Ay-Es-Tee-Why"
+      },
+      {
+        "id": 7441,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/7441?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Pusillin and the Elder Azj'Tordin"
+      },
+      {
+        "id": 92069,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/92069?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Claws That Rend, Tusks that Gore"
+      },
+      {
+        "id": 96088,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/96088?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "In Demand - Titan Relics"
+      },
+      {
+        "id": 2991,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/2991?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Nekrum's Medallion"
+      },
+      {
+        "id": 83934,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/83934?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Show Me the Money!"
+      },
+      {
+        "id": 8922,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/8922?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "A Supernatural Device"
+      },
+      {
+        "id": 5343,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/5343?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Barov Family Fortune"
+      },
+      {
+        "id": 2882,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/2882?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Cuergo's Gold"
+      },
+      {
+        "id": 4764,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4764?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Doomrigger's Clasp"
+      },
+      {
+        "id": 5243,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/5243?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Houses of the Holy"
+      },
+      {
+        "id": 5214,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/5214?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Great Ezra Grimm"
+      },
+      {
+        "id": 92344,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/92344?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Get to the Roots of It"
+      },
+      {
+        "id": 4126,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4126?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Hurley Blackbreath"
+      },
+      {
+        "id": 4701,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4701?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Put Her Down"
+      },
+      {
+        "id": 3909,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/3909?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Videre Elixir"
+      },
+      {
+        "id": 5903,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/5903?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "A Plague Upon Thee"
+      },
+      {
+        "id": 3785,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/3785?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Morrowgrain Research"
+      },
+      {
+        "id": 7482,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/7482?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elven Legends"
+      },
+      {
+        "id": 3701,
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/3701?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Smoldering Ruins of Thaurissan"
+      }
+    ]
+  },
+  "headers": {
+    "battlenet-namespace": "profile-forever-us",
+    "content-type": "application/json;charset=UTF-8",
+    "last-modified": "Tue, 1 Dec 2026 03:06:59 GMT"
+  },
+  "request": {
+    "params": {
+      "locale": "en_US",
+      "namespace": "profile-forever-us"
+    },
+    "path": "/profile/wow/character/slacker-hz/quests"
+  },
+  "status": 200
+}

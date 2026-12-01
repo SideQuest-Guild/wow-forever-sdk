@@ -1,0 +1,359 @@
+{
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz/appearance?namespace=profile-forever-us"
+      }
+    },
+    "character": {
+      "id": 5068435,
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/slacker-hz?namespace=profile-forever-us"
+      },
+      "name": "Slacker",
+      "slug": "slacker-hz",
+      "surname": "Hz"
+    },
+    "customizations": [
+      {
+        "choice": {
+          "display_order": 0,
+          "id": 1
+        },
+        "option": {
+          "id": 9,
+          "name": "Skin Color"
+        }
+      },
+      {
+        "choice": {
+          "display_order": 4,
+          "id": 24
+        },
+        "option": {
+          "id": 10,
+          "name": "Face"
+        }
+      },
+      {
+        "choice": {
+          "display_order": 6,
+          "id": 50,
+          "name": "Loose"
+        },
+        "option": {
+          "id": 11,
+          "name": "Hair Style"
+        }
+      },
+      {
+        "choice": {
+          "display_order": 6,
+          "id": 67
+        },
+        "option": {
+          "id": 12,
+          "name": "Hair Color"
+        }
+      },
+      {
+        "choice": {
+          "display_order": 18,
+          "id": 4144
+        },
+        "option": {
+          "id": 463,
+          "name": "Eye Color"
+        }
+      },
+      {
+        "choice": {
+          "display_order": 0,
+          "id": 5056,
+          "name": "Narrow"
+        },
+        "option": {
+          "id": 525,
+          "name": "Face Shape"
+        }
+      },
+      {
+        "choice": {
+          "display_order": 0,
+          "id": 9915,
+          "name": "Thin"
+        },
+        "option": {
+          "id": 890,
+          "name": "Eyebrows"
+        }
+      },
+      {
+        "choice": {
+          "display_order": 0,
+          "id": 56651,
+          "name": "Round"
+        },
+        "option": {
+          "id": 8789,
+          "name": "Ears"
+        }
+      },
+      {
+        "choice": {
+          "display_order": 0,
+          "id": 78934,
+          "name": "Bearded"
+        },
+        "option": {
+          "id": 9494,
+          "name": "Facial Hair"
+        }
+      }
+    ],
+    "faction": {
+      "name": "Alliance",
+      "type": "ALLIANCE"
+    },
+    "gender": {
+      "name": "Male",
+      "type": "MALE"
+    },
+    "guild_crest": {
+      "background": {
+        "color": {
+          "id": 60
+        }
+      },
+      "border": {
+        "color": {
+          "id": 0,
+          "rgba": {
+            "a": 1.0,
+            "b": 33,
+            "g": 0,
+            "r": 103
+          }
+        },
+        "id": 0,
+        "media": {
+          "id": 0,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/guild-crest/border/0?namespace=static-1.60.1_70399-forever-us"
+          }
+        }
+      },
+      "emblem": {
+        "color": {
+          "id": 0,
+          "rgba": {
+            "a": 1.0,
+            "b": 33,
+            "g": 0,
+            "r": 103
+          }
+        },
+        "id": 0,
+        "media": {
+          "id": 0,
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/guild-crest/emblem/0?namespace=static-1.60.1_70399-forever-us"
+          }
+        }
+      }
+    },
+    "items": [
+      {
+        "enchant": 0,
+        "id": 4039,
+        "internal_slot_id": 0,
+        "item_appearance_modifier_id": 0,
+        "slot": {
+          "name": "Head",
+          "type": "HEAD"
+        },
+        "subclass": 1
+      },
+      {
+        "enchant": 0,
+        "id": 279833,
+        "internal_slot_id": 1,
+        "slot": {
+          "name": "Neck",
+          "type": "NECK"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 22412,
+        "internal_slot_id": 2,
+        "slot": {
+          "name": "Shoulders",
+          "type": "SHOULDER"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 53,
+        "internal_slot_id": 3,
+        "slot": {
+          "name": "Shirt",
+          "type": "SHIRT"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 10806,
+        "internal_slot_id": 4,
+        "slot": {
+          "name": "Chest",
+          "type": "CHEST"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 18740,
+        "internal_slot_id": 5,
+        "slot": {
+          "name": "Waist",
+          "type": "WAIST"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 16699,
+        "internal_slot_id": 6,
+        "slot": {
+          "name": "Legs",
+          "type": "LEGS"
+        }
+      },
+      {
+        "enchant": 929,
+        "id": 11865,
+        "internal_slot_id": 7,
+        "slot": {
+          "name": "Feet",
+          "type": "FEET"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 226953,
+        "internal_slot_id": 8,
+        "slot": {
+          "name": "Wrist",
+          "type": "WRIST"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 22256,
+        "internal_slot_id": 9,
+        "slot": {
+          "name": "Hands",
+          "type": "HANDS"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 17768,
+        "internal_slot_id": 10,
+        "slot": {
+          "name": "Ring 1",
+          "type": "FINGER_1"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 17045,
+        "internal_slot_id": 11,
+        "slot": {
+          "name": "Ring 2",
+          "type": "FINGER_2"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 17759,
+        "internal_slot_id": 12,
+        "slot": {
+          "name": "Trinket 1",
+          "type": "TRINKET_1"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 260308,
+        "internal_slot_id": 13,
+        "slot": {
+          "name": "Trinket 2",
+          "type": "TRINKET_2"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 12113,
+        "internal_slot_id": 14,
+        "slot": {
+          "name": "Back",
+          "type": "BACK"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 10844,
+        "internal_slot_id": 15,
+        "slot": {
+          "name": "Main Hand",
+          "type": "MAIN_HAND"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 20082,
+        "internal_slot_id": 17,
+        "slot": {
+          "name": "Ranged",
+          "type": "RANGED"
+        }
+      },
+      {
+        "enchant": 0,
+        "id": 275042,
+        "internal_slot_id": 18,
+        "slot": {
+          "name": "Tabard",
+          "type": "TABARD"
+        }
+      }
+    ],
+    "playable_class": {
+      "id": 5,
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Priest"
+    },
+    "playable_race": {
+      "id": 1,
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/playable-race/1?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Human"
+    }
+  },
+  "headers": {
+    "battlenet-namespace": "profile-forever-us",
+    "content-type": "application/json;charset=UTF-8",
+    "last-modified": "Tue, 1 Dec 2026 03:06:59 GMT"
+  },
+  "request": {
+    "params": {
+      "locale": "en_US",
+      "namespace": "profile-forever-us"
+    },
+    "path": "/profile/wow/character/slacker-hz/appearance"
+  },
+  "status": 200
+}

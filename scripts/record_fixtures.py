@@ -163,8 +163,9 @@ VARIANTS: list[tuple[str, str]] = [
 # profile document takes today: one has collections and rendered images, one is a hunter with recent achievements,
 # one has a temporary weapon imbue and a stats sheet from before Blizzard's 2026-11-05 update, one has a shaman imbue
 # with no source item and favorite mounts, one has battleground statistics, one wears transmogrified gear with split
-# shoulders, one wears most of an item set, one has favorite pets, one is a hunter with a collected pet, and one is a
-# hunter whose hunter-pets document answers 200 with no ``hunter_pets`` key.
+# shoulders, one wears most of an item set, one has favorite pets, one is a hunter with a collected pet, one is a
+# hunter whose hunter-pets document answers 200 with no ``hunter_pets`` key, and one has a profile written after
+# Blizzard dropped ``average_item_level`` and ``equipped_item_level`` (late November 2026).
 CHARACTERS = [
     "terrorskull-gloomstep",
     "evoke-saint",
@@ -176,6 +177,7 @@ CHARACTERS = [
     "aille-mistgaze",
     "hiccup-nightfury",
     "septo-caine",
+    "slacker-hz",
 ]
 CHARACTER_DOCUMENTS = [
     "",
